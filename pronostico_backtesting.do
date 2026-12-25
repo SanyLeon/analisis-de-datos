@@ -1,9 +1,7 @@
-*==============================================================
-* PRONOSTICO Y BACKTESTING (origen movil, ventana expansiva)
-* Modelos: Naive, Naive estacional, Deriva, Holt-Winters
-* (aditivo y multiplicativo), Tendencia + dummies estacionales
-* Metricas: RMSE, MAE, MAPE, sesgo, MASE y RMSE relativo
-*==============================================================
+ 
+ * Mi nuevo branch en github
+ 
+ set more off
 clear all
 set more off
 
