@@ -180,4 +180,9 @@ keep fecha y pronostico
 export excel using "pronostico_final.xlsx", firstrow(variables) replace
 
 
+*
 
+sum
+reg 
+
+twoway scatter
